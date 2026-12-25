@@ -6,7 +6,7 @@ import { useDarkMode, useSlideContext } from "@slidev/client";
 
 const { $clicks } = useSlideContext();
 const { isDark } = useDarkMode();
-const src = computed(() => `/shots/incident-${isDark.value ? "dark" : "light"}.webp`);
+const src = computed(() => `${import.meta.env.BASE_URL}shots/incident-${isDark.value ? "dark" : "light"}.webp`);
 const pins = [
   { n: 1, y: 32, text: "The cause, in one line" },
   { n: 2, y: 54, text: "The evidence it read" },

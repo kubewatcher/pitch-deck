@@ -3,8 +3,8 @@
 <script setup lang="ts">
 defineProps<{ values?: Record<string, string> }>();
 const partners = [
-  { name: "Armakine", mark: "/customers/armakine.svg", what: "Runs clusters for clients", line: "“Now the incident already says what failed and why.”" },
-  { name: "Elucidiann", mark: "/customers/elucidiann.svg", what: "AI consultancy, builds on Kubernetes", line: "“It tells us what is wrong, shows what it based that on.”" },
+  { name: "Armakine", mark: `${import.meta.env.BASE_URL}marks/armakine.svg`, what: "Runs clusters for clients", line: "“Now the incident already says what failed and why.”" },
+  { name: "Elucidiann", mark: `${import.meta.env.BASE_URL}marks/elucidiann.svg`, what: "AI consultancy, builds on Kubernetes", line: "“It tells us what is wrong, shows what it based that on.”" },
 ];
 const measures = [
   { key: "explain", name: "Alert to a clear explanation", unit: "median minutes", how: "first alert → diagnosis written" },
