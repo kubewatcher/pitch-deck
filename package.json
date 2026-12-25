@@ -4,10 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "slidev --open=false --port 3030",
-    "build": "slidev build",
-    "export": "slidev export --wait 1200 --output dist/kubewatcher-deck.pdf --timeout 60000",
-    "export:dark": "slidev export --dark --wait 1200 --output dist/kubewatcher-deck-dark.pdf --timeout 60000"
+    "dev": "slidev slides.md --base /customers/ --open=false --port 3030",
+    "dev:investors": "slidev investor.md --base /investors/ --open=false --port 3031",
+    "build": "pnpm build:customers && pnpm build:investors",
+    "build:customers": "slidev build slides.md --base /customers/ --out dist/customers",
+    "build:investors": "slidev build investor.md --base /investors/ --out dist/investors",
+    "export": "slidev export slides.md --wait 1200 --output dist/kubewatcher-deck.pdf --timeout 60000",
+    "export:dark": "slidev export slides.md --dark --wait 1200 --output dist/kubewatcher-deck-dark.pdf --timeout 60000",
+    "export:investors": "slidev export investor.md --output dist/kubewatcher-investor-deck.pdf --timeout 60000"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "^5.3.1",

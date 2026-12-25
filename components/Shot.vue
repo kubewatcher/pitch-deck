@@ -10,7 +10,7 @@ const props = withDefaults(
   { height: 420, focus: "top left" },
 );
 const { isDark } = useDarkMode();
-const src = computed(() => `/shots/${props.name}-${isDark.value ? "dark" : "light"}.webp`);
+const src = computed(() => `${import.meta.env.BASE_URL}shots/${props.name}-${isDark.value ? "dark" : "light"}.webp`);
 </script>
 
 <template>

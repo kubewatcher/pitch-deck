@@ -6,7 +6,7 @@ import { useDarkMode } from "@slidev/client";
 
 const props = withDefaults(defineProps<{ name: string; region: [number, number, number, number]; width?: number; alt: string }>(), { width: 640 });
 const { isDark } = useDarkMode();
-const src = computed(() => `/shots/${props.name}-${isDark.value ? "dark" : "light"}.webp`);
+const src = computed(() => `${import.meta.env.BASE_URL}shots/${props.name}-${isDark.value ? "dark" : "light"}.webp`);
 const scale = computed(() => props.width / props.region[2]);
 </script>
 

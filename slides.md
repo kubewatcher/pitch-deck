@@ -3,6 +3,7 @@ theme: none
 title: KubeWatcher
 info: The KubeWatcher customer deck. The words match the product page.
 colorSchema: light dark
+favicon: /icon.svg
 canvasWidth: 1280
 aspectRatio: 16/9
 fonts:
@@ -164,11 +165,11 @@ kicker: Teams using it
 <div class="grid grid-cols-2 gap-6 mt-8">
   <figure class="m-0 p-6 rounded-[var(--radius-md)] border border-border-subtle bg-surface flex flex-col gap-5">
     <blockquote class="m-0 text-[20px] leading-[31px]">“We run clusters for a few clients, and a page in the middle of the night used to cost someone hours. Now the incident already says what failed and why, and what it looked at to get there. We still approve fixes ourselves, which is how we want it.”</blockquote>
-    <figcaption class="mt-auto flex items-center gap-3"><img src="/customers/armakine.svg" alt="" class="w-8 h-8" /><span><span class="block text-[16px] leading-[22px] font-semibold">Armakine</span><span class="caption-xs text-on-surface-muted">Custom AI systems and intelligent automation</span></span></figcaption>
+    <figcaption class="mt-auto flex items-center gap-3"><img src="/marks/armakine.svg" alt="" class="w-8 h-8" /><span><span class="block text-[16px] leading-[22px] font-semibold">Armakine</span><span class="caption-xs text-on-surface-muted">Custom AI systems and intelligent automation</span></span></figcaption>
   </figure>
   <figure class="m-0 p-6 rounded-[var(--radius-md)] border border-border-subtle bg-surface flex flex-col gap-5">
     <blockquote class="m-0 text-[20px] leading-[31px]">“Most of what we build for clients runs on Kubernetes, and we were never going to hand production to a tool that acts on its own. This one only reads. It tells us what is wrong, shows what it based that on, and any fix waits for one of us to look at it.”</blockquote>
-    <figcaption class="mt-auto flex items-center gap-3"><img src="/customers/elucidiann.svg" alt="" class="w-8 h-8" /><span><span class="block text-[16px] leading-[22px] font-semibold">Elucidiann</span><span class="caption-xs text-on-surface-muted">An AI consultancy that builds only what pays</span></span></figcaption>
+    <figcaption class="mt-auto flex items-center gap-3"><img src="/marks/elucidiann.svg" alt="" class="w-8 h-8" /><span><span class="block text-[16px] leading-[22px] font-semibold">Elucidiann</span><span class="caption-xs text-on-surface-muted">An AI consultancy that builds only what pays</span></span></figcaption>
   </figure>
 </div>
 
