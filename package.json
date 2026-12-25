@@ -1,0 +1,28 @@
+{
+  "name": "kubewatcher-pitch-deck",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open=false --port 3030",
+    "build": "slidev build",
+    "export": "slidev export --wait 1200 --output dist/kubewatcher-deck.pdf --timeout 60000",
+    "export:dark": "slidev export --dark --wait 1200 --output dist/kubewatcher-deck-dark.pdf --timeout 60000"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/open-sans": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@slidev/cli": "53.5.1",
+    "@slidev/client": "53.5.1",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.168",
+    "playwright-chromium": "1.66.1"
+  },
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": "22.x"
+  }
+}

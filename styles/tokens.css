@@ -1,0 +1,89 @@
+/* The Vektor Infra tokens (Gallery White) with the product page's
+   light canvas and hairline (src/features/home/HomePage.module.scss). Change them there first, then here.
+   Light (Gallery White) is the default; `html.dark` switches to Carbon Dark. Each
+   role may be used for. */
+:root {
+  /* Gallery White roles. */
+  --color-canvas: #fefffc; /* the product page's parchment */
+  --color-surface: #fff;
+  --color-surface-elevated: #f4f4f5;
+  --color-on-surface: #09090b;
+  --color-on-surface-secondary: #52525b;
+  --color-on-surface-muted: #71717a;
+  --color-border-subtle: #dee2de; /* the product page's mist hairline */
+  --color-border-strong: #d4d4d8;
+  --color-primary: #c25624; /* copper: product page eyebrows and the one primary action */
+  --color-on-primary: #fff;
+  --color-interactive: #165ead;
+  --color-selected-surface: #eaf1fd;
+  --color-error: #bf0715;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000b;
+  --color-warning: #8a5a00;
+  --color-warning-container: #ffefc7;
+  --color-on-warning-container: #2b1d00;
+  --color-success: #336b00;
+  --color-success-container: #acf773;
+  --color-on-success-container: #0b2000;
+  --color-info-container: #d5e3ff;
+  --color-on-info-container: #001b3c;
+
+  /* Palette steps used by the product page's screen frame. */
+  --palette-copper-400: #d96b38;
+
+  /* The logo's own blue (LogoTile). A brand colour, not a role. */
+  --logo-blue: #297cef;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-xxl: 24px;
+
+  --font-display: "Space Grotesk Variable", "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Open Sans Variable", "Open Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+
+  /* Motion, from the product's tokens: builds use slow and stagger, drawn lines draw, written lines line. */
+  --duration-slow: 320ms;
+  --duration-reveal: 640ms;
+  --duration-stagger: 90ms;
+  --duration-line: 560ms;
+  --duration-draw: 700ms;
+  --duration-pulse: 3200ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --easing-draw: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Slidev's own names, pointed at ours. */
+  --slidev-theme-primary: var(--color-interactive);
+  --slidev-slide-container-background: var(--color-canvas);
+}
+
+/* Carbon Dark roles, as the product page shows them (it keeps the dark theme's own canvas and borders). */
+html.dark {
+  color-scheme: dark;
+  --color-canvas: #09090b;
+  --color-surface: #121215;
+  --color-surface-elevated: #18181b;
+  --color-on-surface: #fafafa;
+  --color-on-surface-secondary: #a1a1aa;
+  --color-on-surface-muted: #71717a;
+  --color-border-subtle: #27272a;
+  --color-border-strong: #3f3f46;
+  --color-primary: #d96b38;
+  --color-on-primary: #09090b;
+  --color-interactive: #a7c8ff;
+  --color-selected-surface: #172338;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000b;
+  --color-on-error-container: #ffdad6;
+  --color-warning: #f5c35b;
+  --color-warning-container: #5c4300;
+  --color-on-warning-container: #ffdf9e;
+  --color-success: #91da5a;
+  --color-success-container: #255100;
+  --color-on-success-container: #acf773;
+  --color-info-container: #004689;
+  --color-on-info-container: #d5e3ff;
+}
